@@ -1,0 +1,281 @@
+:root {
+  --navy: #0d2b45;
+  --blue: #1b4f8a;
+  --gold: #d9a441;
+  --cream: #f6f3ee;
+  --white: #ffffff;
+  --text: #1d2733;
+  --muted: #5e6a75;
+  --border: #d8e0e8;
+  --shadow: 0 12px 30px rgba(13, 43, 69, 0.12);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  color: var(--text);
+  background: var(--cream);
+}
+
+img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+a {
+  color: var(--blue);
+}
+
+a:hover,
+a:focus {
+  color: var(--navy);
+}
+
+.container {
+  width: min(1100px, calc(100% - 2rem));
+  margin: 0 auto;
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -3rem;
+  background: var(--gold);
+  color: var(--navy);
+  padding: 0.75rem 1rem;
+  font-weight: 700;
+  text-decoration: none;
+  border-radius: 0.5rem;
+  z-index: 1000;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+.site-header {
+  background: linear-gradient(135deg, var(--navy), var(--blue));
+  color: var(--white);
+  padding: 4rem 0 3rem;
+}
+
+.eyebrow {
+  margin: 0 0 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #d8e8ff;
+}
+
+.site-header h1 {
+  margin: 0;
+  font-size: clamp(2rem, 4vw, 3.4rem);
+  line-height: 1.15;
+}
+
+.intro-text {
+  max-width: 48rem;
+  margin: 1rem 0 0;
+  font-size: 1.05rem;
+  color: #eef5ff;
+}
+
+.site-nav {
+  background: var(--white);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.nav-list {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 1rem 0;
+}
+
+.nav-list a {
+  display: inline-block;
+  text-decoration: none;
+  color: var(--navy);
+  font-weight: 700;
+  padding: 0.55rem 0.9rem;
+  border-radius: 999px;
+  background: #edf3f9;
+}
+
+.nav-list a:hover,
+.nav-list a:focus {
+  background: #dce9f5;
+}
+
+.section {
+  padding: 3.5rem 0;
+  scroll-margin-top: 5.5rem;
+}
+
+.alt-section {
+  background: #eef4f8;
+}
+
+.section h2 {
+  margin-top: 0;
+  margin-bottom: 1rem;
+  font-size: 2rem;
+  color: var(--navy);
+}
+
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin-top: 1.75rem;
+}
+
+.news-card {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+}
+
+.news-image img {
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+.news-content {
+  padding: 1.25rem;
+}
+
+.news-date {
+  margin: 0 0 0.5rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.news-card h3 {
+  margin: 0 0 0.75rem;
+  font-size: 1.25rem;
+  line-height: 1.3;
+}
+
+.news-card h3 a {
+  text-decoration: none;
+}
+
+.news-card h3 a:hover,
+.news-card h3 a:focus {
+  text-decoration: underline;
+}
+
+.tag {
+  display: inline-block;
+  margin: 0 0 1rem;
+  padding: 0.35rem 0.7rem;
+  border-radius: 999px;
+  background: #e7f0fa;
+  color: var(--navy);
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+.news-card h4 {
+  margin: 0 0 0.5rem;
+  color: var(--navy);
+  font-size: 1rem;
+}
+
+.member-list {
+  margin: 0;
+  padding-left: 1.2rem;
+}
+
+.members-panel {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.member-item {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 1rem;
+  padding: 1.25rem;
+  box-shadow: 0 8px 20px rgba(13, 43, 69, 0.08);
+}
+
+.member-item h3 {
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+  color: var(--navy);
+}
+
+.site-footer {
+  background: var(--navy);
+  color: var(--white);
+  padding: 2rem 0;
+}
+
+.footer-content {
+  text-align: center;
+}
+
+.site-footer p {
+  margin: 0.35rem 0;
+}
+
+.site-footer a {
+  color: #ffd98f;
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.site-footer a:hover,
+.site-footer a:focus {
+  text-decoration: underline;
+}
+
+@media (max-width: 900px) {
+  .news-grid,
+  .members-panel {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .site-header {
+    padding: 3rem 0 2.5rem;
+  }
+
+  .section {
+    padding: 2.75rem 0;
+  }
+
+  .nav-list {
+    gap: 0.5rem;
+  }
+
+  .nav-list a {
+    width: 100%;
+    text-align: center;
+  }
+}
